@@ -13,6 +13,32 @@
 </head>
 
 <body>
+    <div class="container">
+        <div id="login" class="formulario ativo">
+            <h2>Login</h2>
+
+            <input type="email" placeholder="E-mail">
+            <input type="password" placeholder="Senha">
+
+            <button>Entrar</button>
+
+            <div class="link">
+                <a href="#" onclick="mostrarCadastro()">Criar conta</a>
+            </div>
+        </div>
+        <div id="cadastro" class="formulario">
+            <h2>Cadastro</h2>
+
+            <input type="text" placeholder="Nome">
+            <input type="email" placeholder="E-mail">
+            <input type="password" placeholder="Senha">
+
+            <button>Cadastrar</button>
+            <div class="link">
+                <a href="#" onclick="mostrarLogin()">Já tenho conta</a>
+            </div>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 
